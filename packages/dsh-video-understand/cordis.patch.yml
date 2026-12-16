@@ -1,0 +1,18 @@
+- insert:
+    - id: dsh-video-understand
+      name: '@local/dsh-video-understand'
+      config:
+        # Interpreter that has mlx-whisper installed. Empty means auto-detect:
+        # ~/.dsh/video-understand/venv/bin/python, then python3, then python.
+        pythonPath: ''
+        # Whisper model repository used for transcription.
+        model: mlx-community/whisper-large-v3-turbo
+        # Root directory for parsed output. Empty means a "video-out" folder beside the source.
+        outDir: ''
+        # Keyframes extracted per video.
+        maxFrames: 14
+        # Concurrent worker processes for a directory source. Keep at 2 or lower:
+        # higher values crash the local GPU backend.
+        workers: 2
+        # ffmpeg executable used for frame extraction and audio decoding.
+        ffmpegPath: ffmpeg

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Video understanding",
+    "description": "Turns a video into material you can summarize. It transcribes the audio locally into timestamped segments with mlx-whisper, samples keyframes with ffmpeg, and hands you both the transcript file and the frame paths. The model then reads the frames with an image-reading tool and cross-checks them against the transcript, because what is taught in a lecture is usually on screen as much as in the audio. Provide a video file, a folder of videos, or an http(s) URL to the video_understand tool; use mode \"probe\" to read metadata first, and mode \"all\" for the full transcript plus frames. A folder source is processed with low concurrency and resumes where it stopped, so a long course can be parsed in batches. Everything runs on this machine: no audio or frames leave it, though an http(s) URL source is downloaded here first. Limits: the backend needs ffmpeg and a Python with mlx-whisper, installed by the bundled scripts/setup_backend.sh; transcription of a very long recording takes minutes, not seconds; OCR is not used, so on-screen text is understood by reading the frames rather than by recognizing characters; and speech recognition can mishear names.",
+    "detail": "docs/DETAIL.md"
+  }
+}
