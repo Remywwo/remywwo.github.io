@@ -7,6 +7,7 @@ export default antfu(
     formatters: true,
     ignores: [
       '**/posts/**',
+      'dist/**',
     ],
     markdown: {
       overrides: {

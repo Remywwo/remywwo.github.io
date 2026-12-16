@@ -9,6 +9,7 @@ dist-ssr
 components.d.ts
 auto-imports.d.ts
 temp
+.archify
 sponsors.*
 drafts
 *.log
